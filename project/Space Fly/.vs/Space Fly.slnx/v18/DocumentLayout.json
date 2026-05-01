@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\untiyProjects\\Space Fly\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\untiyprojects\\space fly\\assets\\assets\\code\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\assets\\code\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\untiyprojects\\space fly\\assets\\assets\\code\\meteor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\assets\\code\\meteor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\untiyprojects\\space fly\\assets\\assets\\code\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\assets\\code\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\untiyprojects\\space fly\\assets\\assets\\code\\meteorthrower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\assets\\code\\meteorthrower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|e:\\untiyprojects\\space fly\\assets\\assets\\code\\levelstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\assets\\code\\levelstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\assets\\code\\PlayerMovement.cs",
+              "ToolTip": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\assets\\code\\PlayerMovement.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T13:35:34.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MeteorThrower.cs",
+              "DocumentMoniker": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\MeteorThrower.cs",
+              "RelativeDocumentMoniker": "Assets\\assets\\code\\MeteorThrower.cs",
+              "ToolTip": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\MeteorThrower.cs",
+              "RelativeToolTip": "Assets\\assets\\code\\MeteorThrower.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T16:53:33.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LevelState.cs",
+              "DocumentMoniker": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\LevelState.cs",
+              "RelativeDocumentMoniker": "Assets\\assets\\code\\LevelState.cs",
+              "ToolTip": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\LevelState.cs",
+              "RelativeToolTip": "Assets\\assets\\code\\LevelState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T16:29:19.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\assets\\code\\LevelManager.cs",
+              "ToolTip": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\assets\\code\\LevelManager.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAA4wBEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:59:58.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Meteor.cs",
+              "DocumentMoniker": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\Meteor.cs",
+              "RelativeDocumentMoniker": "Assets\\assets\\code\\Meteor.cs",
+              "ToolTip": "E:\\untiyProjects\\Space Fly\\Assets\\assets\\code\\Meteor.cs",
+              "RelativeToolTip": "Assets\\assets\\code\\Meteor.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:59:48.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
